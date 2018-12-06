@@ -20,8 +20,8 @@ on the branch that is made just for starting, `antares-demo-starter`.
 ```
 git fetch
 git checkout -b antares-demo-starter
-git log`
-# One of the first commits should be one bringing in 2.9.0
+git log
+# One of first commits listed should be one updating `antares-protocol` to 2.9.0 or greater
 ```
 
 ## Phase 3 - Run the Application
