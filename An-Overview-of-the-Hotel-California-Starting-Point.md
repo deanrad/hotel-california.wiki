@@ -32,8 +32,11 @@ We have a hybrid client/server app so we run some commands differently on accoun
 yarn run yarns      # npm install both server and client
 yarn start          # start server and client
 ```
+- [ ] Verify that the app runs in the browser on http://localhost:3120 upon `yarn start`.
+- [ ] Verify that live reloading works on the client by changing something in `client/src/App.js`.
+- [ ] Verify live reloading works on the server by deleting some of the hard-coded `initialState` in `server.js`.
 
-Verify that live reloading works on the client by changing something in `client/src/App.js`. Verify live reloading works on the server by deleting some of the hard-coded `initialState` in `server.js`. You should be able to affect the rooms or the occupancy individually, and will have to Reload the browser to see changes (only while it is not yet real time!)
+You should be able to affect the rooms or the occupancy individually, and will have to Reload the browser to see changes (only while it is not yet real time!)
 
 ## Phase 4 - Understand the API Responses
 
