@@ -54,6 +54,8 @@ curl http://localhost:8470/api/occupancy
 
 These endpoints serve up responses from a hard-coded state object in the `initialState` constant of `server.js`.
 
+- [ ] Verify you've seen the responses, through curl, Postman, the browser or another tool
+
 ## Phase 5 - Understand the Redux Actions and State
 
 ### The Store Shape
@@ -69,6 +71,10 @@ These endpoints serve up responses from a hard-coded state object in the `initia
 `setOccupancy` - Sets an individual room's `occupancy`, identified by the room `num` in the payload.
 
 The UI components that need to display a room's number, and a background corresponding to the occupancy, recieve a `num` and an `occupancy`, which we call a RoomView. These are generated on the fly in a `mapStateToProps` function.
+
+- [ ] Verify you've seen these actions in Redux DevTools, and understand what information they convey in their payloads.
+- [ ] Verify you can time-travel with DevTools to see how the app's state changed as each action arrived.
+- [ ] Verify you can manually dispatch an action and see the UI change.
 
 ## Phase 6 - Set up your learning plan to Get Real-Time™️
 
@@ -87,6 +93,6 @@ Get an overview of the most important first changes [here](https://github.com/de
 
 > One never plans to fail; one fails to plan.
 
-If you want to learn to do real-time of this application, you'll need to schedule time to go through these modules. I recommend leaving at least 30 minutes for each module, ideally an hour, if you're at a junior level. Those who have worked with Redux, React, and WebSockets before, and are just learning how the Antares Protocol structures their code, may be able to get by with less.
+If you want to learn to do real-time of this application, you'll need to schedule time to go through these modules. I recommend leaving at least 30-60 minutes for each module, leaving more time if you're very junior. Those who have worked with Redux, React, and WebSockets before, and are just learning how the Antares Protocol structures their code, may be able to get by with less time.
 
 Your timing needs may vary - but open an issue or tweet with your status, or send pull requests - if you want to help yourself stay on track. A fellow Hotel Californian, or myself will get.
